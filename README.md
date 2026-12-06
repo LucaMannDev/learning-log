@@ -1,5 +1,5 @@
 # learning-log
-Weekly log of my journey from zero to GPU kernel engineer.
+Weekly log of my journey from self taught knowlege to GPU kernel engineer.
 
 ## Week 0 (25 to 28 Nov 2026)
 
