@@ -42,3 +42,27 @@ Weekly log of my journey from self taught knowlege to GPU kernel engineer.
 - Triangle nested loops, then Problem Set 1 (Hello, Mario, Cash, Credit)
 - Plain while loops
 - Maths: fractions
+
+- ## Week 2 (7 to 13 Dec 2026)
+
+### Done
+- Table method for pattern problems: work out equations from a drawn output
+- If way vs two loop way (if = one equation, two loops = one per column)
+- Mario (less) and Mario (more) submitted, all green
+- Plain while loops (for when you don't know how many times)
+- Cash submitted
+- % and / to pull digits off a number, Luhn's algorithm
+- Credit submitted, written solo
+- Problem Set 1 finished
+- Week 2 lecture: compile steps, clang flags, arrays, strings as char arrays, \0, strlen, ctype.h, argc/argv, const
+- Command line programs: shout, whisper, reverse (n - 1 - i), rotate ((i + 2) % n)
+
+### Struggled with
+- = vs == and the order of -= / +=
+- Output not matching the spec exactly
+
+### Next
+- Week 2 recall, then Scrabble, Readability, Caesar, Substitution
+
+### Time
+- Mon to Thu, roughly 12 hours. Fri to Sun off
