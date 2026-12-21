@@ -60,6 +60,29 @@ Weekly log of my journey from self taught knowlege to GPU kernel engineer.
 ### Struggled with
 - = vs == and the order of -= / +=
 - Output not matching the spec exactly
+## Week 3 (14 to 20 Dec 2026)
+
+### Done
+- Week 1 recall: loops, while loops, % and /, bool functions, casting, do while
+- Week 2 lesson, all 7 concepts: compiling steps, arrays, strings as char arrays, strlen, chars as numbers (ASCII), argc/argv, constants
+- Week 2 quiz: 10 out of 12
+- Letter to box trick: c - 'A', and box to letter: 'A' + i
+- Walked through a letter counter line by line, then wrote votes.c from a blank file
+- Pseudocode for letter counting patterns: pangram, most common letter, anagram
+- Maths: long division with decimals, percentages, started Khan fractions
+
+### Struggled with
+- Box number vs count (0 vs 1)
+- 'c' vs c (the letter vs the variable)
+- , vs ; in the for loop
+- argc includes the program name
+
+### Next
+- Scrabble, then Readability, Caesar, Substitution
+- Finish fractions, then decimals
+
+### Time
+- Roughly 7 hours. Lost Wed and Thu to work
 
 ### Next
 - Week 2 recall, then Scrabble, Readability, Caesar, Substitution
